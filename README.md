@@ -2,7 +2,7 @@
 
 [Open Sign Sense](https://sign-sense.vercel.app/) | [Translation workspace](https://sign-sense.vercel.app/workspace)
 
-Sign Sense converts trained hand poses and movements into text and speech in the browser. The included library has 39 static signs and 4 motion signs. Open the workspace and enable the camera to translate, or explore the sign guide first.
+Sign Sense converts trained hand poses and movements into text and speech in the browser. The included library has 40 static signs and 4 motion signs. Open the workspace and enable the camera to translate, or explore the sign guide first.
 
 The workspace includes training, practice, voice selection, fullscreen subtitles, a session dashboard and customizable tracking colors.
 
